@@ -1,6 +1,6 @@
 # Diabetes Classification
 
-A machine learning project that compares SVM and KNN on the Pima Indians Diabetes dataset, with and without missing value imputation.
+A data mining project with machine learning that compares SVM and KNN on the Pima Indians Diabetes dataset, with and without missing value imputation.
 
 ## What we did
 
